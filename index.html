@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adamkó Apartmanház · Orfű, a Pécsi-tó partján</title>
+<meta name="description" content="Medencés, wellnesses apartmanház Orfűn, a Pécsi-tó partján, saját stéggel. 2, 2–4 és 4–6 fős klimatizált apartmanok, jacuzzi, szauna, kerékpárok, 7 éjszakától 10% kedvezmény.">
+<!-- Bemutató másolat GitHub Pageshez (verzio2 alapján): PHP és admin nélkül, az űrlap nem küld. A keresők ne indexeljék. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="css/betuk.css">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js','is-loading');</script>
+<noscript><style>.ld{display:none!important}</style></noscript>
+</head>
+<body>
+
+<!-- LOADER: esteledik – a part fényei egyenként felgyúlnak, majd a horizont mentén szétnyílik az ég és a víz -->
+<div class="ld" id="ld" aria-hidden="true">
+  <div class="ld-halves" id="ldHalves"></div>
+  <div class="ld-c" id="ldC">
+    <div class="ld-sky"></div><div class="ld-sea"></div><div class="ld-dusk"></div>
+    <div class="ld-top"><span>Adamkó Apartmanház</span><span>Orfű · Pécsi-tó</span></div>
+    <div class="ld-mark"><span class="ld-w">Adamkó</span></div>
+    <div class="ld-refl" aria-hidden="true"><span class="ld-w">Adamkó</span></div>
+    <div class="ld-hz"></div>
+    <div class="ld-lights" id="ldLights"></div>
+    <div class="ld-row"><span class="ld-lab"><span class="ld-l is-on">Esteledik</span><span class="ld-l">Felgyúlnak a fények</span><span class="ld-l">Jó estét, Orfű.</span></span><span class="ld-num"><b class="ld-n">000</b> / 100</span></div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="hd" id="hd" data-tone="photo">
+  <a class="hd-brand" href="#top" aria-label="Adamkó Apartmanház – az oldal teteje"><b>Adamkó</b><span>Apartmanház · Orfű</span></a>
+  <div class="hd-r">
+    <a class="circ circ--hd hd-tel" href="tel:+36304539216" aria-label="Hívás: +36 30 453 9216"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M5.2 3.6h3l1.4 3.7-2 1.3a10 10 0 0 0 5.8 5.8l1.3-2 3.7 1.4v3a1.6 1.6 0 0 1-1.7 1.6A15.4 15.4 0 0 1 3.6 5.3a1.6 1.6 0 0 1 1.6-1.7z"/></svg></a>
+    <button class="hd-menu" type="button" aria-label="Menü" aria-expanded="false" id="menuBtn"><i></i><i></i></button>
+  </div>
+</header>
+
+<!-- MENU: az ég felülről, a víz alulról zárul össze a horizonton -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-sky"></div><div class="menu-sea"></div><div class="menu-hz"></div>
+  <nav class="menu-in" aria-label="Minden szakasz">
+    <a href="#top"><span class="mn">01</span>Kezdőlap</a>
+    <a href="#rolunk"><span class="mn">02</span>Rólunk</a>
+    <a href="#apartmanok"><span class="mn">03</span>Apartmanjaink</a>
+    <a href="#szolgaltatasok"><span class="mn">04</span>Szolgáltatásaink</a>
+    <a href="#arak"><span class="mn">05</span>Árak</a>
+    <a href="#kedvezmenyek"><span class="mn">06</span>Kedvezmények</a>
+    <a href="#galeria"><span class="mn">07</span>Galéria</a>
+    <a href="#programok"><span class="mn">08</span>Programok</a>
+    <a href="#ajanlatkeres"><span class="mn">09</span>Ajánlatkérés</a>
+    <a href="#kapcsolat"><span class="mn">10</span>Kapcsolat</a>
+  </nav>
+  <div class="menu-foot"><span>7677 Orfű, Dollár utca 34.</span><a href="tel:+36304539216">+36 30 453 9216</a><button type="button" class="menu-aszf js-aszf">ÁSZF</button><button type="button" class="menu-aszf js-adat">Adatkezelés</button></div>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero" data-tone="photo" aria-label="Bevezető">
+    <div class="hl"><div class="drift" id="heroDrift"><img data-kep="hero" src="assets/img/hero.webp" alt="Az Adamkó Apartmanház esti fényekben, csillagos ég alatt" fetchpriority="high"></div></div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-l" id="heroL">
+      <h1 class="hero-t" id="heroT" aria-label="A Pécsi-tó partján."><span class="ln" style="--li:0"><span>A Pécsi-tó</span></span><span class="ln" style="--li:1"><span>partján.</span></span></h1>
+    </div>
+    <div class="hero-r" id="heroR">
+      <p class="hero-k e1">Orfű · 2013-ban újjáépítve</p>
+      <p class="hero-p e2">Medencés, wellnesses apartmanház saját stéggel. Klimatizált apartmanok 2–6 főre, közvetlenül az Aquapark mellett.</p>
+      <a class="pill e3" href="#ajanlatkeres"><span class="pill-w" aria-hidden="true"><i></i></span><span class="pill-l">Ajánlatkérés</span><span class="pill-d" aria-hidden="true"><i class="ar a1"></i><i class="ar a2"></i></span></a>
+    </div>
+  </section>
+
+  <!-- RÓLUNK -->
+  <section class="ab wrap" id="rolunk" data-tone="light">
+    <div class="ab-h">
+      <h2 class="h2 st"><span class="st-l" data-sx="-1">Stégtől</span><span class="st-l" data-sx="-1">a medencéig.</span></h2>
+      <div class="ab-meta rv"><span class="yr">/Rólunk</span><p>Orfű, Pécsi-tó<br>a házhoz tartozó stéggel</p></div>
+    </div>
+    <div class="ab-grid">
+      <div class="ab-txt">
+        <p class="ab-k rv">Ahol a pihenés élménnyé válik</p>
+        <p class="ab-lead rv">Szeretettel várjuk az Adamkó Apartmanházban, ahol a nyugalom, a kényelem és a kellemes kikapcsolódás találkozik. Szálláshelyünk ideális választás mindazok számára, akik szeretnének kiszakadni a hétköznapokból, feltöltődni és értékes időt tölteni szeretteikkel.</p>
+        <p class="ab-p rv">Modern, kényelmes apartmanjaink kellemes környezetet biztosítanak a pihenéshez, legyen szó családi kikapcsolódásról vagy baráti utazásról. Nálunk a vendégek nyugodt környezetben élvezhetik a kikapcsolódás minden pillanatát.</p>
+        <p class="ab-p rv">Az Adamkó Apartmanházban nem csupán szállást kínálunk, hanem élményeket, feltöltődést és otthonos vendégszeretetet. Várjuk szeretettel, hogy nálunk is felejthetetlen legyen az itt töltött idő!</p>
+        <div class="ab-facts">
+          <div class="fact rv"><b>2013</b><span>újjáépítve</span></div>
+          <div class="fact rv"><b>2</b><span>kültéri medence,<br>az egyik fedett</span></div>
+          <div class="fact rv"><b>4</b><span>elemű fűtött wellness:<br>infraszauna, jakuzzi, zuhany, pihenő</span></div>
+          <div class="fact rv"><b>1</b><span>saját stég, bérelhető<br>vízi eszközökkel</span></div>
+        </div>
+      </div>
+      <figure class="ab-ph rv">
+        <div class="fd"><div class="fd-i" data-k=".05"><img loading="lazy" decoding="async" data-kep="rolunk" src="assets/img/s/bg7.webp" alt="A ház stégje a Pécsi-tavon, nyáron, horgászbotokkal" style="object-position:50% 60%"></div></div>
+        <figcaption>A ház stégje · Pécsi-tó</figcaption>
+        <a class="badge" href="#programok" aria-label="Programok Orfűn">
+          <svg class="badge-ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="bRing" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#bRing" textLength="289" lengthAdjust="spacing">SAJÁT STÉG · PÉCSI-TÓ · ORFŰ · ÁLLATBARÁT HÁZ ·</textPath></text></svg>
+          <svg class="badge-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 15c3-2.4 5-2.4 8 0s5 2.4 8 0 5-2.4 8 0"/><path d="M8 21c3-2.4 5-2.4 8 0s5 2.4 8 0 5-2.4 8 0"/><path d="M8 27c3-2.4 5-2.4 8 0s5 2.4 8 0 5-2.4 8 0"/></svg>
+        </a>
+      </figure>
+    </div>
+  </section>
+
+  <!-- APARTMANOK (sötét) -->
+  <section class="apt" id="apartmanok" data-tone="night">
+    <div class="apt-h wrap">
+      <h2 class="h2 st"><span class="st-l" data-sx="-1">Kettőtől</span><span class="st-l" data-sx="-1">hat főig.</span></h2>
+      <div class="apt-meta rv">
+        <span class="yr">/Apartmanjaink</span>
+        <p class="apt-in">Az Adamkó Apartmanházban különböző méretű, kényelmes és igényesen kialakított apartmanok közül választhat, így párok, családok és baráti társaságok számára is ideális szálláshelyet kínálunk.</p>
+      </div>
+    </div>
+    <div class="apt-grid wrap">
+      <figure class="ag ag1 rv"><div class="fd"><div class="fd-i" data-k=".045"><img loading="lazy" decoding="async" data-kep="apt-1" src="assets/img/g/00948_dsc_4926.webp" alt="Világos nappali étkezővel és nagy ablakokkal"></div></div><figcaption><span>01</span>Nappali és étkező</figcaption></figure>
+      <figure class="ag ag2 rv"><div class="fd"><div class="fd-i" data-k=".05"><img loading="lazy" decoding="async" data-kep="apt-2" src="assets/img/g/01935_dsc_4811m.webp" alt="Hálószoba erkélyajtóval" style="object-position:50% 40%"></div></div><figcaption><span>02</span>Hálószoba</figcaption></figure>
+      <div class="ag ag-tx rv">
+        <span class="yr">/Felszereltség</span>
+        <ul class="eq">
+          <li>TV</li><li>Klíma</li><li>Ruhaszárító</li><li>Kerti bútor a teraszon</li>
+        </ul>
+        <p class="eq-k">Konyha</p>
+        <ul class="eq eq-s">
+          <li>Elektromos főzőlap</li><li>Mikró</li><li>Kávéfőző</li><li>Vízforraló</li><li>Edények</li><li>Tányérok, evőeszközök</li>
+        </ul>
+        <p class="eq-n">Törölköző előzetes igénylésre bérelhető: 500 Ft + 1 500 Ft kaució.</p>
+      </div>
+      <figure class="ag ag3 rv"><div class="fd"><div class="fd-i" data-k=".045"><img loading="lazy" decoding="async" data-kep="apt-3" src="assets/img/g/81921_dsc_4799-2.webp" alt="Konyha étkezőpulttal, kilátással a kertre"></div></div><figcaption><span>03</span>Konyha</figcaption></figure>
+      <figure class="ag ag4 rv"><div class="fd"><div class="fd-i" data-k=".045"><img loading="lazy" decoding="async" data-kep="apt-4" src="assets/img/g/72346_dsc_4943.webp" alt="Hálószoba beépített szekrénnyel"></div></div><figcaption><span>04</span>Hálószoba</figcaption></figure>
+      
+    </div>
+    <div class="cap wrap">
+      <div class="cap-h rv"><span class="yr">/Három kialakítás</span><p>Apartmanjaink három különböző kialakításban érhetők el</p></div>
+      <div class="cap-row" id="capRow"></div>
+      <div class="cap-end rv">
+        <p>Minden apartmanunk a kényelmes pihenést szolgálja, hogy vendégeink a nálunk töltött idő alatt valóban otthon érezzék magukat. Válassza az Ön igényeinek megfelelő apartmant, és élvezze a gondtalan kikapcsolódást az Adamkó Apartmanházban!</p>
+        <a class="pill pill--light" href="#ajanlatkeres"><span class="pill-w" aria-hidden="true"><i></i></span><span class="pill-l">Ajánlatkérés</span><span class="pill-d" aria-hidden="true"><i class="ar a1"></i><i class="ar a2"></i></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SZOLGÁLTATÁSOK -->
+  <section class="svc" id="szolgaltatasok" data-tone="cream">
+    <div class="wrap svc-h">
+      <h2 class="h2 st"><span class="st-l" data-sx="-1">Benne van</span><span class="st-l" data-sx="1">az árban.</span></h2>
+      <p class="svc-p rv">Az Adamkó Apartmanházban a pihenés és a kikapcsolódás minden pillanatára gondoltunk. Vendégeink számára wellnesslehetőségekkel és aktív kikapcsolódási programokkal tesszük még élménydúsabbá az itt töltött időt.</p>
+    </div>
+    <div class="svc-grid wrap">
+      <figure class="sv sv1 rv"><div class="fd"><div class="fd-i" data-k=".045"><img loading="lazy" decoding="async" data-kep="szolg-1" src="assets/img/g/60184_drm00143k.webp" alt="Kültéri medence napozóágyakkal, mögötte a Pécsi-tó"></div></div><figcaption><b><span>01</span>Medence</b><p>A medence ideális hely a felfrissülésre, a nyári napok élvezetére és a gondtalan pihenésre. Napozzon, csobbanjon, és élvezze a kikapcsolódás szabadságát.</p></figcaption></figure>
+      <div class="sv sv-tx rv">
+        <span class="yr">/Díjmentes</span>
+        <b class="sv-big"><span data-count="10">0</span></b>
+        <ul class="sv-list" id="svList"></ul>
+      </div>
+      <figure class="sv sv2 rv"><div class="fd"><div class="fd-i" data-k=".05"><img loading="lazy" decoding="async" data-kep="szolg-2" src="assets/img/g/35106_drm00281k.webp" alt="Jacuzzi a fa teraszon, mellette pezsgő és poharak"></div></div><figcaption><b><span>02</span>Jacuzzi</b><p>Merüljön el a jacuzzi kellemes, meleg vizében, lazítsa el testét és hagyja maga mögött a mindennapok fáradalmait. A tökéletes kikapcsolódás egy hosszú nap után, vagy akár egy romantikus este részeként.</p></figcaption></figure>
+      <figure class="sv sv3 rv"><div class="fd"><div class="fd-i" data-k=".045"><img loading="lazy" decoding="async" data-kep="szolg-3" src="assets/img/g/80679_drm00130-hdrk.webp" alt="A wellness rész pihenőágyakkal"></div></div><figcaption><b><span>03</span>Szauna</b><p>A szaunázás tökéletes lehetőség a testi-lelki feltöltődésre. Relaxáljon, kapcsolódjon ki, és élvezze a nyugalom pillanatait wellnessrészlegünkön.</p></figcaption></figure>
+      <figure class="sv sv4 rv"><div class="fd"><div class="fd-i" data-k=".045"><img loading="lazy" decoding="async" data-kep="szolg-4" src="assets/img/g/61370_drm00113k.webp" alt="Pergola kerékpárokkal és pingpongasztallal"></div></div><figcaption><b><span>04</span>Kerékpárok</b><p>Fedezze fel a környéket két keréken! Kerékpárjaink segítségével aktívan töltheti a szabadidejét, barangolhat a környéken, és új élményeket szerezhet a természetben.</p></figcaption></figure>
+      <figure class="sv sv5 rv"><div class="fd"><div class="fd-i" data-k=".04"><img loading="lazy" decoding="async" data-kep="szolg-5" src="assets/img/g/99436_dji_0213k.webp" alt="A Pécsi-tó partja és a stégek madártávlatból" style="object-position:50% 88%"></div></div><figcaption><b><span>05</span>Stég <em>élmények a vízparton</em></b><p>Stégünk különleges lehetőséget kínál a vízparti kikapcsolódásra. Élvezze a természet közelségét, a víz nyugtató hangulatát, napozzon, pihenjen, vagy gyönyörködjön a környezet szépségében! A stég tökéletes helyszín egy csendes reggeli kávéhoz vagy egy hangulatos naplementéhez.</p></figcaption></figure>
+    </div>
+    <div class="svc-end wrap">
+      <p class="svc-z rv">Az Adamkó Apartmanházban a wellness, az aktív kikapcsolódás és a kényelmes pihenés tökéletes harmóniája várja vendégeinket.</p>
+      <p class="svc-n rv">A ház területén őrzés nélküli, kamerával megfigyelt szabadtéri parkoló van. A wellness rész időszakosan üzemel. A ház állatbarát.</p>
+    </div>
+  </section>
+
+  <!-- SZALAG -->
+  <div class="mq" data-amb aria-label="7 éjszakától 10% kedvezmény"><div class="mq-in" aria-hidden="true"></div></div>
+
+  <!-- ÁRAK -->
+  <section class="pr wrap" id="arak" data-tone="light">
+    <div class="pr-h">
+      <h2 class="h2 st"><span class="st-l" data-sx="-1">Árak</span><span class="st-l" data-sx="-1">2027.</span></h2>
+      <div class="pr-meta rv"><span class="yr">/Ft · fő · éj</span><p>16 év felett az ár<br>+ idegenforgalmi adó</p></div>
+    </div>
+    <div class="pr-table rv" id="prTable" role="table" aria-label="Szállásdíjak"></div>
+    <div class="pr-min">
+      <div class="pr-min-h rv"><span class="yr">/Minimum</span><p>Apartmanonként és éjszakánként minimálisan fizetendő</p></div>
+      <div class="pr-min-row" id="prMin"></div>
+    </div>
+    <div class="pr-info">
+      <h3 class="pr-k rv">Jó tudni</h3>
+      <ol class="info" id="info"></ol>
+      <p class="pr-n rv">Az ajánlatkérés nem minősül foglalásnak. Ha az ajánlatban szereplő apartmant le szeretné foglalni, kérjük, vegye fel velünk a kapcsolatot, és előleget csak egyeztetés után utaljon. <button type="button" class="tlink js-aszf">Általános szerződési feltételek</button></p>
+    </div>
+  </section>
+
+  <!-- KEDVEZMÉNYEK (tó) -->
+  <section class="dc" id="kedvezmenyek" data-tone="lake">
+    <div class="wrap dc-in">
+      <div class="dc-l">
+        <h2 class="h2 st"><span class="st-l" data-sx="-1">Hét éj,</span><span class="st-l" data-sx="-1">tíz százalék.</span></h2>
+        <div class="dc-big rv"><b><span data-count="10">0</span>%</b><p>Foglaljon legalább 7 éjszakára, és mi 10% kedvezménnyel jutalmazzuk a hosszabb pihenést!</p></div>
+        <p class="dc-n rv">A kedvezmények egyéni szobafoglalásra vonatkoznak, a foglaltság függvényében érvényesek, és más kedvezménnyel nem vonhatók össze, ha az ajánlat másként nem rendelkezik.</p>
+      </div>
+      <div class="dc-r">
+        <article class="pk pk--hosszu rv">
+          <div class="pk-top"><span class="yr">/Kedvezmény</span><span class="pk-min">min. 7 éj</span></div>
+          <h3>Maradjon tovább, pihenjen többet – és&nbsp;spóroljon!</h3>
+          <p class="pk-s">A valódi kikapcsolódáshoz idő kell! Engedje, hogy a pihenés ne csak néhány napra szóljon, hanem legyen lehetősége igazán feltöltődni, élvezni a wellness szolgáltatásainkat, felfedezni a környéket és megfeledkezni a hétköznapok rohanásáról.</p>
+          <p class="pk-s">Több idő a relaxációra, több élmény, kevesebb rohanás – mindezt kedvezőbb áron. A hosszabb pihenés most még vonzóbb! Várjuk szeretettel az Adamkó Apartmanházban!</p>
+          <div class="pk-foot"><p class="pk-p">Időpont és ár ajánlatkérésre</p><a class="circ circ--o" href="#ajanlatkeres" aria-label="Ajánlatkérés 7 éjszakára, 10% kedvezménnyel"><span class="cw" aria-hidden="true"><i></i></span><i class="ar ar-r a1"></i><i class="ar ar-r a2"></i></a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALÉRIA -->
+  <section class="gl" id="galeria" data-tone="light">
+    <h2 class="h2 h2c st" data-szoveg="galeria-cim"><span class="st-l" data-sx="-1">Nézzen</span><span class="st-l" data-sx="1">körül.</span></h2>
+    <div class="tabs wrap rv" role="tablist" aria-label="Galéria kategóriák" id="glTabs"></div>
+    <div class="gl-grid wrap" id="glGrid"></div>
+    <div class="gl-more wrap"><button type="button" class="pill pill--dark" id="glMore"><span class="pill-w" aria-hidden="true"><i></i></span><span class="pill-l">Összes fotó</span><span class="pill-d" aria-hidden="true"><i class="ar a1"></i><i class="ar a2"></i></span></button></div>
+  </section>
+
+  <!-- PROGRAMOK (sötét) -->
+  <section class="pg" id="programok" data-tone="night">
+    <div class="wrap pg-in">
+      <div class="pg-l">
+        <h2 class="h2 st"><span class="st-l" data-sx="-1">Orfű</span><span class="st-l" data-sx="-1">körülöttünk.</span></h2>
+        <p class="pg-p rv">Orfű Pécstől mintegy 14 km-re, a Mecsek hegyhát közepén fekszik. Legfőbb vonzereje a hatvanas-hetvenes években épült három tó: az Orfűi, a Pécsi és a Herman Ottó-tó. Az első kettő a fürdőzőké és a vízisportoké, a Herman Ottó-tó tájvédelmi jellegű, ott csak horgászni lehet.</p>
+        <p class="pg-p pg-p2 rv">Strandok, sportpályák, lovardák, horgászat, kajak, vitorlázás és csónakázás. Látnivaló a Kemencés Udvar és Tájház néprajzi gyűjteménye, az Orfűi Malommúzeum és a Vízfő-forrás tanösvénye. Az Orfűi Lovasnapok, a díjugratás és az öttusa a lovassport baranyai központjává teszik a falut.</p>
+        <div class="acc" id="pgAcc"></div>
+      </div>
+      <div class="pg-r">
+        <figure class="pg-ph rv"><div class="fd"><div class="fd-i" data-k=".04"><img loading="lazy" decoding="async" data-kep="programok" src="assets/img/g/99436_dji_0213k.webp" alt="A Pécsi-tó partja és a stégek madártávlatból"></div></div><figcaption>A Pécsi-tó partja · madártávlatból</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- AJÁNLATKÉRÉS -->
+  <section class="rq" id="ajanlatkeres" data-tone="cream">
+    <div class="wrap rq-in">
+      <div class="rq-l">
+        <h2 class="h2 st"><span class="st-l" data-sx="-1">Kérjen</span><span class="st-l" data-sx="-1">ajánlatot.</span></h2>
+        <p class="rq-p rv">Írja meg, mikor érkezne, hány éjszakára, hányan jönnek, és milyen apartmant keres. Az ajánlatot írásban küldjük, 24 órán belül él. Az ajánlatkérés nem minősül foglalásnak.</p>
+        <div class="rq-c rv">
+          <a href="tel:+36304539216" class="rq-big">+36 30 453 9216</a>
+          <a href="mailto:adamkoapartman@gmail.com" class="rf" data-t="adamkoapartman@gmail.com">adamkoapartman@gmail.com</a>
+        </div>
+      </div>
+      <form class="fm rv" id="fm" action="#" novalidate>
+        <div class="fm-row fm-3">
+          <label class="fl"><span>Név</span><input type="text" name="nev" autocomplete="name" maxlength="120" required></label>
+          <label class="fl"><span>E-mail cím</span><input type="email" name="email" autocomplete="email" maxlength="160" required></label>
+          <label class="fl"><span>Telefonszám</span><input type="tel" name="tel" autocomplete="tel" maxlength="40" required></label>
+        </div>
+        <div class="fm-row fm-2">
+          <div class="fl fl-date">
+            <span id="dtLab">Érkezés</span>
+            <button type="button" class="dt-btn" id="dtBtn" aria-haspopup="dialog" aria-expanded="false" aria-labelledby="dtLab dtVal"><b id="dtVal">Válasszon dátumot</b><em id="dtSeason"></em><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="4.5" width="14" height="12" rx="1.5"/><path d="M3 8.5h14M7 2.8v3.4M13 2.8v3.4"/></svg></button>
+            <div class="cal" id="cal" role="dialog" aria-label="Érkezés dátuma" hidden></div>
+            <input type="hidden" name="erkezes" id="dtIn">
+          </div>
+          <div class="fl">
+            <span id="njLab">Éjszakák száma</span>
+            <div class="step" role="group" aria-labelledby="njLab" data-min="2" data-max="30" data-v="2" data-name="ejszaka">
+              <button type="button" class="st-b" data-d="-1" aria-label="Kevesebb éjszaka">−</button><output aria-live="polite">2</output><button type="button" class="st-b" data-d="1" aria-label="Több éjszaka">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="fm-row fm-2">
+          <div class="fl">
+            <span id="feLab">Felnőttek</span>
+            <div class="step" role="group" aria-labelledby="feLab" data-min="1" data-max="30" data-v="2" data-name="felnott">
+              <button type="button" class="st-b" data-d="-1" aria-label="Kevesebb felnőtt">−</button><output aria-live="polite">2</output><button type="button" class="st-b" data-d="1" aria-label="Több felnőtt">+</button>
+            </div>
+          </div>
+          <div class="fl">
+            <span id="gyLab">Gyermekek</span>
+            <div class="step" role="group" aria-labelledby="gyLab" data-min="0" data-max="20" data-v="0" data-name="gyerek">
+              <button type="button" class="st-b" data-d="-1" aria-label="Kevesebb gyermek">−</button><output aria-live="polite">0</output><button type="button" class="st-b" data-d="1" aria-label="Több gyermek">+</button>
+            </div>
+          </div>
+        </div>
+        <p class="fm-k" id="aptLab">Milyen apartmant keres? <em>Darabszám típusonként</em></p>
+        <div class="fm-row fm-3" role="group" aria-labelledby="aptLab">
+          <div class="fl">
+            <span id="a2Lab">2 fős</span>
+            <div class="step" role="group" aria-labelledby="a2Lab" data-min="0" data-max="6" data-v="1" data-name="apt2">
+              <button type="button" class="st-b" data-d="-1" aria-label="Kevesebb 2 fős apartman">−</button><output aria-live="polite">1</output><button type="button" class="st-b" data-d="1" aria-label="Több 2 fős apartman">+</button>
+            </div>
+          </div>
+          <div class="fl">
+            <span id="a24Lab">2–4 fős</span>
+            <div class="step" role="group" aria-labelledby="a24Lab" data-min="0" data-max="6" data-v="0" data-name="apt24">
+              <button type="button" class="st-b" data-d="-1" aria-label="Kevesebb 2–4 fős apartman">−</button><output aria-live="polite">0</output><button type="button" class="st-b" data-d="1" aria-label="Több 2–4 fős apartman">+</button>
+            </div>
+          </div>
+          <div class="fl">
+            <span id="a46Lab">4–6 fős</span>
+            <div class="step" role="group" aria-labelledby="a46Lab" data-min="0" data-max="6" data-v="0" data-name="apt46">
+              <button type="button" class="st-b" data-d="-1" aria-label="Kevesebb 4–6 fős apartman">−</button><output aria-live="polite">0</output><button type="button" class="st-b" data-d="1" aria-label="Több 4–6 fős apartman">+</button>
+            </div>
+          </div>
+        </div>
+        <label class="fl fl-ta"><span>Megjegyzés</span><textarea name="megjegyzes" rows="3" maxlength="2000"></textarea></label>
+        <div class="fm-hp" aria-hidden="true"><label>Weboldal<input type="text" name="weboldal" tabindex="-1" autocomplete="off"></label></div>
+        <label class="fm-ok"><input type="checkbox" name="adatkezeles" value="1" required><span class="fm-box" aria-hidden="true"></span><span>Elolvastam az <button type="button" class="tlink js-adat">adatkezelési tájékoztatót</button>.</span></label>
+        <div class="fm-foot">
+          <p class="fm-msg" id="fmMsg" role="status"></p>
+          <button class="pill pill--dark" type="submit" id="fmBtn"><span class="pill-w" aria-hidden="true"><i></i></span><span class="pill-l">Ajánlatot kérek</span><span class="pill-d" aria-hidden="true"><i class="ar a1"></i><i class="ar a2"></i></span></button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- KAPCSOLAT / FOOTER -->
+<footer class="ft" id="kapcsolat" data-tone="pine">
+  <div class="wrap">
+    <h2 class="ft-t st"><span class="st-l" data-sx="-1">Várjuk</span><span class="st-l" data-sx="1">Orfűn.</span></h2>
+    <div class="ft-kap">
+      <div class="ft-kap-l rv">
+        <span class="yr">/Kapcsolat</span>
+        <a class="ft-big" href="tel:+36304539216">+36 30 453 9216</a>
+        <a class="ft-mail rf" href="mailto:adamkoapartman@gmail.com" data-t="adamkoapartman@gmail.com">adamkoapartman@gmail.com</a>
+        <p class="ft-cim">Adamkó Apartmanház<br>7677 Orfű, Dollár utca 34.</p>
+        <a class="pill pill--light" href="https://www.google.com/maps/search/?api=1&amp;query=Orf%C5%B1%2C%20Doll%C3%A1r%20utca%2034" target="_blank" rel="noopener"><span class="pill-w" aria-hidden="true"><i></i></span><span class="pill-l">Útvonaltervezés</span><span class="pill-d" aria-hidden="true"><i class="ar a1"></i><i class="ar a2"></i></span></a>
+      </div>
+      <div class="map rv" id="map">
+        <img class="map-ph" src="assets/img/g/59509_dji_0201k.webp" alt="Az apartmanház és a kert madártávlatból" loading="lazy" decoding="async">
+        <div class="map-ov">
+          <span class="yr">/Térkép</span>
+          <div class="map-c">
+            <button type="button" class="pill pill--light" id="mapBtn"><span class="pill-w" aria-hidden="true"><i></i></span><span class="pill-l">Térkép betöltése</span><span class="pill-d" aria-hidden="true"><i class="ar a1"></i><i class="ar a2"></i></span></button>
+            <p>A térképet a Google Maps tölti be, ezért csak kattintásra jelenik meg. <button type="button" class="tlink js-adat">Adatkezelés</button></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ft-cols">
+      <div><h3>Cím</h3><span>Adamkó Apartmanház</span><span>7677 Orfű, Dollár utca 34.</span></div>
+      <div><h3>Elérhetőség</h3><a href="tel:+36304539216" class="rf" data-t="+36 30 453 9216">+36 30 453 9216</a><a href="mailto:adamkoapartman@gmail.com" class="rf" data-t="adamkoapartman@gmail.com">adamkoapartman@gmail.com</a></div>
+      <div><h3>Ház</h3><a href="#rolunk" class="rf" data-t="Rólunk">Rólunk</a><a href="#apartmanok" class="rf" data-t="Apartmanjaink">Apartmanjaink</a><a href="#szolgaltatasok" class="rf" data-t="Szolgáltatásaink">Szolgáltatásaink</a><a href="#galeria" class="rf" data-t="Galéria">Galéria</a></div>
+      <div><h3>Foglalás</h3><a href="#arak" class="rf" data-t="Árak">Árak</a><a href="#kedvezmenyek" class="rf" data-t="Kedvezmények">Kedvezmények</a><a href="#programok" class="rf" data-t="Programok">Programok</a><button type="button" class="rf js-aszf" data-t="ÁSZF">ÁSZF</button><button type="button" class="rf js-adat" data-t="Adatkezelés">Adatkezelés</button></div>
+    </div>
+    <div class="ft-bar"><span>© 2026 Adamkó Kft.</span><span>Érkezés 14–17 óra · távozás 10 óráig</span><a href="#top" class="rf" data-t="Vissza az elejére ↑">Vissza az elejére ↑</a></div>
+  </div>
+</footer>
+
+<!-- ÁSZF és adatkezelési tájékoztató panel -->
+<div class="dw" id="dw" aria-hidden="true">
+  <div class="dw-bg" data-close></div>
+  <aside class="dw-p" role="dialog" aria-modal="true" aria-labelledby="dwT" tabindex="-1">
+    <div class="dw-h"><div><span class="yr" id="dwK">/ÁSZF · Adamkó Kft.</span><h2 id="dwT">Általános szerződési feltételek</h2></div><button type="button" class="dw-x" data-close aria-label="Bezárás"><i></i><i></i></button></div>
+    <div class="dw-acc" id="dwAcc"></div>
+    <div class="dw-acc" id="dwAdat" hidden></div>
+  </aside>
+</div>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Galéria">
+  <div class="lb-st"><img id="lbImg" alt=""></div>
+  <div class="lb-bar"><span class="lb-n" id="lbN">01 / 33</span><span class="lb-c" id="lbC"></span></div>
+  <button type="button" class="circ circ--lb lb-prev" id="lbPrev" aria-label="Előző fotó"><span class="cw" aria-hidden="true"><i></i></span><i class="ar ar-l a1"></i><i class="ar ar-l a2"></i></button>
+  <button type="button" class="circ circ--lb lb-next" id="lbNext" aria-label="Következő fotó"><span class="cw" aria-hidden="true"><i></i></span><i class="ar ar-r a1"></i><i class="ar ar-r a2"></i></button>
+  <button type="button" class="dw-x lb-x" id="lbX" aria-label="Bezárás"><i></i><i></i></button>
+</div>
+
+<script src="js/adatok.js"></script>
+<script src="js/tartalom.js?v=1"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
