@@ -1,7 +1,7 @@
-/* Adamkó Apartmanház – a tartalomkezelőből közzétett tartalom (2026-11-19 11:19, 1. változat).
+/* Adamkó Apartmanház – a tartalomkezelőből közzétett tartalom (2026-12-02 10:41, 2. változat).
    Az admin felület írja felül, kézzel ne szerkeszd. */
 window.TARTALOM={
-    "revizio": 1,
+    "revizio": 2,
     "kepek": {
         "hero": {
             "src": "assets/img/hero.webp",
@@ -217,88 +217,262 @@ window.TARTALOM={
             "c": "kert"
         },
         {
-            "t": "assets/img/t/51730_dsc_2167.webp",
-            "g": "assets/img/g/51730_dsc_2167.webp",
-            "a": "Nappali kanapéval, fa mennyezettel",
-            "c": "apartman"
-        },
-        {
-            "t": "assets/img/t/25408_dsc_2171.webp",
-            "g": "assets/img/g/25408_dsc_2171.webp",
-            "a": "Nyitott konyha és nappali",
-            "c": "apartman"
-        },
-        {
             "t": "assets/img/t/06381_drm00209k.webp",
             "g": "assets/img/g/06381_drm00209k.webp",
             "a": "Fedett medence napozóágyakkal",
             "c": "kert"
         },
         {
-            "t": "assets/img/t/73470_drm00269k.webp",
-            "g": "assets/img/g/73470_drm00269k.webp",
-            "a": "Vendég a kerti jakuzziban",
+            "t": "assets/img/t/95098_dsc_4837.webp",
+            "g": "assets/img/g/95098_dsc_4837.webp",
+            "a": "Medence a ház előtt, napozóágyakkal",
             "c": "kert"
         },
         {
-            "t": "assets/img/t/56705_dsc_2169.webp",
-            "g": "assets/img/g/56705_dsc_2169.webp",
+            "t": "assets/img/t/47752_dsc_4803m2.webp",
+            "g": "assets/img/g/47752_dsc_4803m2.webp",
+            "a": "Konyha, mögötte lépcső az emeletre",
+            "c": "apartman"
+        },
+        {
+            "t": "assets/img/t/04754_dsc_4904.webp",
+            "g": "assets/img/g/04754_dsc_4904.webp",
+            "a": "Infraszauna a wellness részben",
+            "c": "wellness"
+        },
+        {
+            "t": "assets/img/t/87935_dsc_4857.webp",
+            "g": "assets/img/g/87935_dsc_4857.webp",
+            "a": "Lounge-sarok a tóra néző teraszon",
+            "c": "kornyek"
+        },
+        {
+            "t": "assets/img/t/44714_dsc_4813m.webp",
+            "g": "assets/img/g/44714_dsc_4813m.webp",
             "a": "Hálószoba franciaággyal",
             "c": "apartman"
         },
         {
-            "t": "assets/img/t/51929_dsc_0294.webp",
-            "g": "assets/img/g/51929_dsc_0294.webp",
-            "a": "Hálószoba",
+            "t": "assets/img/t/85883_dsc_5344m.webp",
+            "g": "assets/img/g/85883_dsc_5344m.webp",
+            "a": "Kerti jakuzzi a fa teraszon",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/32207_dsc_4819.webp",
+            "g": "assets/img/g/32207_dsc_4819.webp",
+            "a": "Fürdőszoba zuhanykabinnal",
             "c": "apartman"
         },
         {
-            "t": "assets/img/t/54934_dsc_0249.webp",
-            "g": "assets/img/g/54934_dsc_0249.webp",
-            "a": "Nappali étkezőasztallal",
+            "t": "assets/img/t/91102_dsc_4832.webp",
+            "g": "assets/img/g/91102_dsc_4832.webp",
+            "a": "A medence és a napozóágyak a ház előtt",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/63537_dsc_4931.webp",
+            "g": "assets/img/g/63537_dsc_4931.webp",
+            "a": "Nappali étkezővel, lépcső az emeletre",
             "c": "apartman"
         },
         {
-            "t": "assets/img/t/12323_dsc_0258.webp",
-            "g": "assets/img/g/12323_dsc_0258.webp",
-            "a": "Hálószoba",
+            "t": "assets/img/t/46655_dsc_4912.webp",
+            "g": "assets/img/g/46655_dsc_4912.webp",
+            "a": "Pihenőágyak a wellness részben",
+            "c": "wellness"
+        },
+        {
+            "t": "assets/img/t/61532_dsc_5350.webp",
+            "g": "assets/img/g/61532_dsc_5350.webp",
+            "a": "Tóparti terasz pálmákkal és babzsákokkal",
+            "c": "kornyek"
+        },
+        {
+            "t": "assets/img/t/33283_dsc_4805.webp",
+            "g": "assets/img/g/33283_dsc_4805.webp",
+            "a": "Konyhapult kávéfőzővel és nyitott polcokkal",
             "c": "apartman"
         },
         {
-            "t": "assets/img/t/60765_dsc_0250.webp",
-            "g": "assets/img/g/60765_dsc_0250.webp",
-            "a": "Étkező és konyha",
+            "t": "assets/img/t/28762_dsc_4869.webp",
+            "g": "assets/img/g/28762_dsc_4869.webp",
+            "a": "Kalózhajós játszótér, mögötte trambulin",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/77754_dsc_4944.webp",
+            "g": "assets/img/g/77754_dsc_4944.webp",
+            "a": "Erkély, rálátással a medencére",
             "c": "apartman"
         },
         {
-            "t": "assets/img/t/42934_dsc_0253.webp",
-            "g": "assets/img/g/42934_dsc_0253.webp",
-            "a": "Előtér lépcsővel",
+            "t": "assets/img/t/52802_dsc_4905.webp",
+            "g": "assets/img/g/52802_dsc_4905.webp",
+            "a": "Pihenősarok és zuhany a wellness részben",
+            "c": "wellness"
+        },
+        {
+            "t": "assets/img/t/76206_dsc_4947m.webp",
+            "g": "assets/img/g/76206_dsc_4947m.webp",
+            "a": "Hálószoba nagy gardróbszekrénnyel",
             "c": "apartman"
         },
         {
-            "t": "assets/img/t/63605_dsc_0289.webp",
-            "g": "assets/img/g/63605_dsc_0289.webp",
-            "a": "Konyha, lépcső a galériára",
+            "t": "assets/img/t/93401_dsc_4888.webp",
+            "g": "assets/img/g/93401_dsc_4888.webp",
+            "a": "Bográcsozó a kertben",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/65915_dsc_5352.webp",
+            "g": "assets/img/g/65915_dsc_5352.webp",
+            "a": "Fedett kerti étkező hosszú asztalokkal",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/67315_dsc_4958-2.webp",
+            "g": "assets/img/g/67315_dsc_4958-2.webp",
+            "a": "Két hálószoba erkélyajtóval",
             "c": "apartman"
         },
         {
-            "t": "assets/img/t/28266_dsc_2170.webp",
-            "g": "assets/img/g/28266_dsc_2170.webp",
-            "a": "Fürdőszoba",
+            "t": "assets/img/t/52651_dsc_5338m.webp",
+            "g": "assets/img/g/52651_dsc_5338m.webp",
+            "a": "Kilátás a kertből a Pécsi-tóra",
+            "c": "kornyek"
+        },
+        {
+            "t": "assets/img/t/75821_dsc_4917.webp",
+            "g": "assets/img/g/75821_dsc_4917.webp",
+            "a": "Beltéri jakuzzi nagy ablakokkal",
+            "c": "wellness"
+        },
+        {
+            "t": "assets/img/t/01688_dsc_4932.webp",
+            "g": "assets/img/g/01688_dsc_4932.webp",
+            "a": "Konyha hűtővel és mikrohullámú sütővel",
             "c": "apartman"
         },
         {
-            "t": "assets/img/t/44537_dsc_0309.webp",
-            "g": "assets/img/g/44537_dsc_0309.webp",
-            "a": "Fürdőszoba",
+            "t": "assets/img/t/50401_dsc_4839.webp",
+            "g": "assets/img/g/50401_dsc_4839.webp",
+            "a": "Pálmák és napozóágyak a medence mellett",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/73522_dsc_4940.webp",
+            "g": "assets/img/g/73522_dsc_4940.webp",
+            "a": "Hálószoba erkéllyel, kilátás a kertre",
             "c": "apartman"
         },
         {
-            "t": "assets/img/t/08106_dsc_0310.webp",
-            "g": "assets/img/g/08106_dsc_0310.webp",
-            "a": "Zuhanyzó",
+            "t": "assets/img/t/71304_dsc_4872.webp",
+            "g": "assets/img/g/71304_dsc_4872.webp",
+            "a": "Mászóvár hintával és csúszdával",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/57685_dsc_4950.webp",
+            "g": "assets/img/g/57685_dsc_4950.webp",
+            "a": "Fürdőszoba üveg zuhanykabinnal",
             "c": "apartman"
+        },
+        {
+            "t": "assets/img/t/86212_dsc_4860.webp",
+            "g": "assets/img/g/86212_dsc_4860.webp",
+            "a": "Lounge-terasz a tóparton",
+            "c": "kornyek"
+        },
+        {
+            "t": "assets/img/t/82217_dsc_4855.webp",
+            "g": "assets/img/g/82217_dsc_4855.webp",
+            "a": "Sétány a kerten át a tópart felé",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/07453_dsc_4816.webp",
+            "g": "assets/img/g/07453_dsc_4816.webp",
+            "a": "Erkély a fák és a medence felé",
+            "c": "apartman"
+        },
+        {
+            "t": "assets/img/t/94684_dsc_4913.webp",
+            "g": "assets/img/g/94684_dsc_4913.webp",
+            "a": "A wellness rész fagerendás mennyezettel",
+            "c": "wellness"
+        },
+        {
+            "t": "assets/img/t/62071_dsc_5348m.webp",
+            "g": "assets/img/g/62071_dsc_5348m.webp",
+            "a": "Jakuzzi a napvitorla alatt, a tó mellett",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/24413_dsc_4821m.webp",
+            "g": "assets/img/g/24413_dsc_4821m.webp",
+            "a": "Zuhanyzó mozaikcsempével",
+            "c": "apartman"
+        },
+        {
+            "t": "assets/img/t/62185_dsc_4867.webp",
+            "g": "assets/img/g/62185_dsc_4867.webp",
+            "a": "Kalózhajós játszótér, háttérben a tó",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/98464_dsc_4922.webp",
+            "g": "assets/img/g/98464_dsc_4922.webp",
+            "a": "Árnyékos terasz napvitorlával",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/09293_dsc_4879.webp",
+            "g": "assets/img/g/09293_dsc_4879.webp",
+            "a": "Kerékpártároló és pingpongasztal a pergola alatt",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/99589_dsc_5364.webp",
+            "g": "assets/img/g/99589_dsc_5364.webp",
+            "a": "A fedett étkezőpavilon a tóparton",
+            "c": "kornyek"
+        },
+        {
+            "t": "assets/img/t/05126_dsc_4884.webp",
+            "g": "assets/img/g/05126_dsc_4884.webp",
+            "a": "A kalózhajó a fenyők között",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/48638_dsc_4878.webp",
+            "g": "assets/img/g/48638_dsc_4878.webp",
+            "a": "Az apartmanház a kert felől",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/16995_dsc_5341.webp",
+            "g": "assets/img/g/16995_dsc_5341.webp",
+            "a": "Kerti jakuzzi virágládákkal",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/12077_dsc_4882.webp",
+            "g": "assets/img/g/12077_dsc_4882.webp",
+            "a": "Kerti sétány a pergolához",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/07601_dsc_4827.webp",
+            "g": "assets/img/g/07601_dsc_4827.webp",
+            "a": "Az apartmanház és a fedett medence",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/34140_dsc_5353.webp",
+            "g": "assets/img/g/34140_dsc_5353.webp",
+            "a": "A fedett étkező belülről",
+            "c": "kert"
         }
     ],
     "fulek": [

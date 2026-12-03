@@ -25,20 +25,49 @@ window.ADATOK = {
     {f:'90632_dji_0212k', c:'kert', a:'A medence felülről, napozóágyakkal'},
     {f:'61370_drm00113k', c:'kert', a:'Pergola kerékpárokkal és pingpongasztallal'},
     {s:'bg9', c:'kert', a:'Játszótér csúszdával a kertben'},
-    {f:'51730_dsc_2167', c:'apartman', a:'Nappali kanapéval, fa mennyezettel'},
-    {f:'25408_dsc_2171', c:'apartman', a:'Nyitott konyha és nappali'},
     {f:'06381_drm00209k', c:'kert', a:'Fedett medence napozóágyakkal'},
-    {f:'73470_drm00269k', c:'kert', a:'Vendég a kerti jakuzziban'},
-    {f:'56705_dsc_2169', c:'apartman', a:'Hálószoba franciaággyal'},
-    {f:'51929_dsc_0294', c:'apartman', a:'Hálószoba'},
-    {f:'54934_dsc_0249', c:'apartman', a:'Nappali étkezőasztallal'},
-    {f:'12323_dsc_0258', c:'apartman', a:'Hálószoba'},
-    {f:'60765_dsc_0250', c:'apartman', a:'Étkező és konyha'},
-    {f:'42934_dsc_0253', c:'apartman', a:'Előtér lépcsővel'},
-    {f:'63605_dsc_0289', c:'apartman', a:'Konyha, lépcső a galériára'},
-    {f:'28266_dsc_2170', c:'apartman', a:'Fürdőszoba'},
-    {f:'44537_dsc_0309', c:'apartman', a:'Fürdőszoba'},
-    {f:'08106_dsc_0310', c:'apartman', a:'Zuhanyzó'}
+    {f:'95098_dsc_4837', c:'kert', a:'Medence a ház előtt, napozóágyakkal'},
+    {f:'47752_dsc_4803m2', c:'apartman', a:'Konyha, mögötte lépcső az emeletre'},
+    {f:'04754_dsc_4904', c:'wellness', a:'Infraszauna a wellness részben'},
+    {f:'87935_dsc_4857', c:'kornyek', a:'Lounge-sarok a tóra néző teraszon'},
+    {f:'44714_dsc_4813m', c:'apartman', a:'Hálószoba franciaággyal'},
+    {f:'85883_dsc_5344m', c:'kert', a:'Kerti jakuzzi a fa teraszon'},
+    {f:'32207_dsc_4819', c:'apartman', a:'Fürdőszoba zuhanykabinnal'},
+    {f:'91102_dsc_4832', c:'kert', a:'A medence és a napozóágyak a ház előtt'},
+    {f:'63537_dsc_4931', c:'apartman', a:'Nappali étkezővel, lépcső az emeletre'},
+    {f:'46655_dsc_4912', c:'wellness', a:'Pihenőágyak a wellness részben'},
+    {f:'61532_dsc_5350', c:'kornyek', a:'Tóparti terasz pálmákkal és babzsákokkal'},
+    {f:'33283_dsc_4805', c:'apartman', a:'Konyhapult kávéfőzővel és nyitott polcokkal'},
+    {f:'28762_dsc_4869', c:'kert', a:'Kalózhajós játszótér, mögötte trambulin'},
+    {f:'77754_dsc_4944', c:'apartman', a:'Erkély, rálátással a medencére'},
+    {f:'52802_dsc_4905', c:'wellness', a:'Pihenősarok és zuhany a wellness részben'},
+    {f:'76206_dsc_4947m', c:'apartman', a:'Hálószoba nagy gardróbszekrénnyel'},
+    {f:'93401_dsc_4888', c:'kert', a:'Bográcsozó a kertben'},
+    {f:'65915_dsc_5352', c:'kert', a:'Fedett kerti étkező hosszú asztalokkal'},
+    {f:'67315_dsc_4958-2', c:'apartman', a:'Két hálószoba erkélyajtóval'},
+    {f:'52651_dsc_5338m', c:'kornyek', a:'Kilátás a kertből a Pécsi-tóra'},
+    {f:'75821_dsc_4917', c:'wellness', a:'Beltéri jakuzzi nagy ablakokkal'},
+    {f:'01688_dsc_4932', c:'apartman', a:'Konyha hűtővel és mikrohullámú sütővel'},
+    {f:'50401_dsc_4839', c:'kert', a:'Pálmák és napozóágyak a medence mellett'},
+    {f:'73522_dsc_4940', c:'apartman', a:'Hálószoba erkéllyel, kilátás a kertre'},
+    {f:'71304_dsc_4872', c:'kert', a:'Mászóvár hintával és csúszdával'},
+    {f:'57685_dsc_4950', c:'apartman', a:'Fürdőszoba üveg zuhanykabinnal'},
+    {f:'86212_dsc_4860', c:'kornyek', a:'Lounge-terasz a tóparton'},
+    {f:'82217_dsc_4855', c:'kert', a:'Sétány a kerten át a tópart felé'},
+    {f:'07453_dsc_4816', c:'apartman', a:'Erkély a fák és a medence felé'},
+    {f:'94684_dsc_4913', c:'wellness', a:'A wellness rész fagerendás mennyezettel'},
+    {f:'62071_dsc_5348m', c:'kert', a:'Jakuzzi a napvitorla alatt, a tó mellett'},
+    {f:'24413_dsc_4821m', c:'apartman', a:'Zuhanyzó mozaikcsempével'},
+    {f:'62185_dsc_4867', c:'kert', a:'Kalózhajós játszótér, háttérben a tó'},
+    {f:'98464_dsc_4922', c:'kert', a:'Árnyékos terasz napvitorlával'},
+    {f:'09293_dsc_4879', c:'kert', a:'Kerékpártároló és pingpongasztal a pergola alatt'},
+    {f:'99589_dsc_5364', c:'kornyek', a:'A fedett étkezőpavilon a tóparton'},
+    {f:'05126_dsc_4884', c:'kert', a:'A kalózhajó a fenyők között'},
+    {f:'48638_dsc_4878', c:'kert', a:'Az apartmanház a kert felől'},
+    {f:'16995_dsc_5341', c:'kert', a:'Kerti jakuzzi virágládákkal'},
+    {f:'12077_dsc_4882', c:'kert', a:'Kerti sétány a pergolához'},
+    {f:'07601_dsc_4827', c:'kert', a:'Az apartmanház és a fedett medence'},
+    {f:'34140_dsc_5353', c:'kert', a:'A fedett étkező belülről'}
   ],
   galeriaFulek: [['mind','Mind'],['kert','Kert és medence'],['wellness','Wellness'],['apartman','Apartmanok'],['kornyek','Tópart']],
 
@@ -61,20 +90,20 @@ window.ADATOK = {
     ['2–4', 'Egy külön hálószobával és nappalival, ideális párok vagy kisebb családok számára.'],
     ['4–6', 'Két külön hálószobával és nappalival, kényelmes elhelyezést biztosítva nagyobb családoknak vagy baráti társaságoknak.']
   ],
-  /* Érkezés: Rólunk 14–16, Árak 14–17, ÁSZF 14:00-tól – az Árak oldal szerepel. ELLENŐRIZNI */
+  /* Érkezés: 14–17 óra között személyesen, 17 után önálló átvétellel, előre utalással (ügyfél, 2026-12-02) */
   tudnivalok: [
-    ['Érkezés', 'Az érkezés napján 14 és 17 óra között foglalható el a szállás.'],
+    ['Érkezés', 'Az érkezés napján 14 és 17 óra között foglalható el a szállás. 17 óra után is érkezhet: ilyenkor önállóan veszi át a szállást, a szállásdíj előre utalásával.'],
     ['Távozás', 'A távozás napján 10 óráig kérjük elhagyni az apartmant.'],
     ['Minimum', 'Apartmanjaink 2 éjszakától foglalhatók.'],
     ['Előleg', 'A foglalást 30% előleggel fogadjuk el, 3 munkanapon belüli utalással. Lemondáskor a foglaló nem jár vissza.'],
     ['Lemondás', 'Az érkezést megelőző 7. nap 12:00 óráig lehetséges.'],
-    ['Fizetés', 'Készpénz, átutalás és SZÉP kártya. Az ár az idegenforgalmi adót nem tartalmazza.'],
+    ['Fizetés', 'Készpénz, bankkártya (a helyszínen), átutalás és SZÉP kártya. Az ár az idegenforgalmi adót nem tartalmazza.'],
     ['Korábbi érkezés', 'Korábbi vagy későbbi érkezés és távozás előzetes egyeztetéssel, szabad hely függvényében.'],
     ['FOO fesztivál', 'A Fishing on Orfű fesztivál idejére áraink nem érvényesek.']
   ],
 
   /* ---------- Szolgáltatások (díjmentes) ---------- */
-  ingyenes: ['Kerékpárhasználat','Nyitott és fedett medence','Napágyak','Játszótér','Grillezés','Bográcsozás','Szabadtéri játékok','Wifi a recepció környékén','Wellness rész','Kenu'],
+  ingyenes: ['Kerékpárhasználat','Nyitott és fedett medence','Napágyak','Saját stég','Horgászati lehetőség','Törölköző','Játszótér','Grillezés','Bográcsozás','Szabadtéri játékok','Wifi a recepció környékén','Wellness rész','Kenu'],
 
   /* ---------- Programok (Programok oldal) ---------- */
   programok: [
@@ -196,7 +225,7 @@ window.ASZF=[
 "n": 11,
 "t": "Fizetés módja, garancia",
 "i": [
-"A megrendelt szolgáltatások ellenértéke fizethető a helyszínen készpénzzel, SZÉP kártyával, átutalással, az apartman házba való érkezés napján.",
+"A megrendelt szolgáltatások ellenértéke fizethető a helyszínen készpénzzel, bankkártyával, SZÉP kártyával, átutalással, az apartman házba való érkezés napján.",
 "Átutalás esetén – amennyiben a szolgáltatóval kötött megállapodás másként nem rendelkezik – a megrendelt szolgáltatások ellenértékét a Vendég köteles legalább két banki munkanappal az érkezés előtt az apartman ház bankszámlájára átutalni.",
 "Az egyéni szobafoglalás garantálásához 30 %, kiemelt időszakokban 50 %, de legalább 1 napi szállásdíj megfizetése szükséges előlegként, mely történhet banki átutalással, készpénz befizetéssel, SZÉP kártyás fizetéssel."
 ]
