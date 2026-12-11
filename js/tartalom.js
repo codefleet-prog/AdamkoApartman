@@ -1,7 +1,7 @@
-/* Adamkó Apartmanház – a tartalomkezelőből közzétett tartalom (2026-12-02 10:41, 2. változat).
+/* Adamkó Apartmanház – a tartalomkezelőből közzétett tartalom (2026-12-11 09:07, 4. változat).
    Az admin felület írja felül, kézzel ne szerkeszd. */
 window.TARTALOM={
-    "revizio": 2,
+    "revizio": 4,
     "kepek": {
         "hero": {
             "src": "assets/img/hero.webp",
@@ -133,16 +133,16 @@ window.TARTALOM={
             "c": "wellness"
         },
         {
+            "t": "assets/img/t/58306_img_3901.webp",
+            "g": "assets/img/g/58306_img_3901.webp",
+            "a": "Kajakozás a Pécsi-tavon",
+            "c": "kornyek"
+        },
+        {
             "t": "assets/img/t/17744_drm00284k.webp",
             "g": "assets/img/g/17744_drm00284k.webp",
             "a": "Medence a napvitorla alatt, mögötte az apartmanház",
             "c": "kert"
-        },
-        {
-            "t": "assets/img/t/72346_dsc_4943.webp",
-            "g": "assets/img/g/72346_dsc_4943.webp",
-            "a": "Hálószoba beépített szekrénnyel",
-            "c": "apartman"
         },
         {
             "t": "assets/img/t/87795_drm00082k.webp",
@@ -157,10 +157,10 @@ window.TARTALOM={
             "c": "kornyek"
         },
         {
-            "t": "assets/img/t/79697_dsc_4928-3.webp",
-            "g": "assets/img/g/79697_dsc_4928-3.webp",
-            "a": "Étkező és konyha",
-            "c": "apartman"
+            "t": "assets/img/t/41827_img_3920.webp",
+            "g": "assets/img/g/41827_img_3920.webp",
+            "a": "Pingpong a kertben",
+            "c": "kert"
         },
         {
             "t": "assets/img/t/16215_dsc_2186.webp",
@@ -169,10 +169,34 @@ window.TARTALOM={
             "c": "wellness"
         },
         {
-            "t": "assets/img/t/59509_dji_0201k.webp",
-            "g": "assets/img/g/59509_dji_0201k.webp",
+            "t": "assets/img/t/84205_dji_0201.webp",
+            "g": "assets/img/g/84205_dji_0201.webp",
             "a": "Az apartmanház és a kert madártávlatból",
             "c": "kert"
+        },
+        {
+            "t": "assets/img/t/73052_dji_0204.webp",
+            "g": "assets/img/g/73052_dji_0204.webp",
+            "a": "A ház, a kert és a Pécsi-tó madártávlatból",
+            "c": "kornyek"
+        },
+        {
+            "t": "assets/img/t/26914_drm00147.webp",
+            "g": "assets/img/g/26914_drm00147.webp",
+            "a": "Medence és napozóágyak pálmalevelek mögül",
+            "c": "kert"
+        },
+        {
+            "t": "assets/img/t/72346_dsc_4943.webp",
+            "g": "assets/img/g/72346_dsc_4943.webp",
+            "a": "Hálószoba beépített szekrénnyel",
+            "c": "apartman"
+        },
+        {
+            "t": "assets/img/t/79697_dsc_4928-3.webp",
+            "g": "assets/img/g/79697_dsc_4928-3.webp",
+            "a": "Étkező és konyha",
+            "c": "apartman"
         },
         {
             "t": "assets/img/t/81921_dsc_4799-2.webp",
@@ -199,8 +223,8 @@ window.TARTALOM={
             "c": "apartman"
         },
         {
-            "t": "assets/img/t/90632_dji_0212k.webp",
-            "g": "assets/img/g/90632_dji_0212k.webp",
+            "t": "assets/img/t/31476_dji_0212.webp",
+            "g": "assets/img/g/31476_dji_0212.webp",
             "a": "A medence felülről, napozóágyakkal",
             "c": "kert"
         },
