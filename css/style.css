@@ -485,6 +485,12 @@ html:not(.is-loading) .ac-b:hover .ac-t{transform:translate3d(10px,0,0)}
 /* ---------- FOOTER (fenyő) ---------- */
 .ft{background:var(--pine);color:var(--cr);padding:clamp(90px,8vw,160px) 0 0}
 .ft-t{font:300 clamp(48px,6.6vw,136px)/1.04 var(--f);letter-spacing:-.04em;text-transform:uppercase}
+/* szezonális nyitvatartás a cím mellett: jól látható, a cím aljához igazítva */
+.ft-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:clamp(28px,3vw,56px) clamp(40px,5vw,100px)}
+.ft-nyit{display:flex;flex-direction:column;align-items:flex-start;padding:4px 0 6px clamp(20px,1.8vw,32px);border-left:1px solid var(--sand)}
+.ft-nyit .yr{opacity:.6;margin-bottom:clamp(16px,1.4vw,24px)}
+.ft-nyit-d{font:300 clamp(30px,3vw,56px)/1.04 var(--f);letter-spacing:-.025em}
+.ft-nyit-p{margin-top:clamp(12px,1vw,18px);font-size:clamp(15px,1.1vw,18px);line-height:1.45;opacity:.8}
 .ft-row{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-top:clamp(40px,4vw,76px);padding-bottom:clamp(40px,4vw,70px);border-bottom:1px solid rgba(247,243,236,.16)}
 .ft-big{font:300 clamp(28px,2.8vw,52px)/1 var(--f);letter-spacing:-.02em;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:8px;transition:color .3s}
 .ft-big:hover{color:var(--sand)}
