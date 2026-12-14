@@ -449,6 +449,7 @@ html:not(.is-loading) .ac-b:hover .ac-t{transform:translate3d(10px,0,0)}
 .cal-h button{width:34px;height:34px;border-radius:50%;border:0;background:none;cursor:pointer;box-shadow:inset 0 0 0 1px var(--line);position:relative;overflow:hidden}
 .cal-h button .ar{width:14px;height:14px;margin:-7px 0 0 -7px}
 .cal-h button:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+.cal-h button[disabled]{opacity:.3;cursor:default;box-shadow:inset 0 0 0 1px var(--line)}
 .cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
 .cal-g span{font:500 11px/28px var(--f);letter-spacing:.06em;color:var(--muted)}
 .cal-g button{height:36px;border:0;border-radius:50%;background:none;cursor:pointer;font:400 14px/1 var(--f);color:var(--ink);transition:background .3s var(--ease),color .3s}
@@ -456,7 +457,7 @@ html:not(.is-loading) .ac-b:hover .ac-t{transform:translate3d(10px,0,0)}
 .cal-g button[disabled]{color:#C9C3B8;cursor:default;background:none}
 .cal-g button.s-fo{box-shadow:inset 0 -2px 0 rgba(213,154,82,.55)}
 .cal-g button[aria-pressed=true]{background:var(--ink);color:var(--cr)}
-.cal-f{display:flex;gap:16px;margin-top:12px;font-size:12px;color:var(--muted)}
+.cal-f{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:12px;color:var(--muted)}
 .cal-f i{display:inline-block;width:14px;height:2px;margin-right:6px;vertical-align:middle;background:rgba(213,154,82,.8)}
 .step{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;padding:5px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line)}
 .step output{min-width:36px;text-align:center;font:400 19px/1 var(--f);font-variant-numeric:tabular-nums}

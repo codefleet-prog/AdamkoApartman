@@ -223,18 +223,21 @@
   var HU_D=['vasárnap','hétfő','kedd','szerda','csütörtök','péntek','szombat'];
   var cal=$('#cal'), dtBtn=$('#dtBtn'), dtVal=$('#dtVal'), dtSeason=$('#dtSeason'), dtIn=$('#dtIn');
   var today=new Date(); today.setHours(0,0,0,0);
-  var calM=new Date(today.getFullYear(),today.getMonth(),1), sel=null;
+  /* szezonális nyitvatartás: május 1. – szeptember 30.; a naptár csak ezeket a hónapokat mutatja */
+  function nyitva(y,mo){ return mo>=4&&mo<=8; }
+  function nyitoHo(y,mo,ir){ var d=new Date(y,mo,1); while(!nyitva(d.getFullYear(),d.getMonth())) d=new Date(d.getFullYear(),d.getMonth()+ir,1); return d; }
+  var calMin=nyitoHo(today.getFullYear(),today.getMonth(),1), calM=calMin, sel=null;
   function season(d){ var m=d.getMonth()+1; if(m>=6&&m<=8) return 'Főszezon'; if(m===5||m===9) return 'Elő- és utószezon'; return ''; }
   function renderCal(){
     var y=calM.getFullYear(), mo=calM.getMonth(), first=(new Date(y,mo,1).getDay()+6)%7, days=new Date(y,mo+1,0).getDate();
-    var h='<div class="cal-h"><button type="button" data-m="-1" aria-label="Előző hónap"><i class="ar ar-l a1" style="transform:none"></i></button><span>'+y+'. '+HU_M[mo]+'</span><button type="button" data-m="1" aria-label="Következő hónap"><i class="ar ar-r a1" style="transform:none"></i></button></div><div class="cal-g">';
+    var h='<div class="cal-h"><button type="button" data-m="-1" aria-label="Előző hónap"'+(calM<=calMin?' disabled':'')+'><i class="ar ar-l a1" style="transform:none"></i></button><span>'+y+'. '+HU_M[mo]+'</span><button type="button" data-m="1" aria-label="Következő hónap"><i class="ar ar-r a1" style="transform:none"></i></button></div><div class="cal-g">';
     ['H','K','Sze','Cs','P','Szo','V'].forEach(function(d){ h+='<span>'+d+'</span>'; });
     for(var i=0;i<first;i++) h+='<span></span>';
     for(var dd=1;dd<=days;dd++){
-      var dt=new Date(y,mo,dd), past=dt<today, fo=season(dt)==='Főszezon', on=sel&&dt.getTime()===sel.getTime();
+      var dt=new Date(y,mo,dd), past=dt<today||!nyitva(y,mo), fo=season(dt)==='Főszezon', on=sel&&dt.getTime()===sel.getTime();
       h+='<button type="button" data-d="'+dd+'"'+(past?' disabled':'')+(fo?' class="s-fo"':'')+' aria-pressed="'+(on?'true':'false')+'" aria-label="'+y+'. '+HU_M[mo]+' '+dd+'., '+HU_D[dt.getDay()]+(fo?', főszezon':'')+'">'+dd+'</button>';
     }
-    h+='</div><div class="cal-f"><span><i></i>Főszezon (jún.–aug.)</span></div>';
+    h+='</div><div class="cal-f"><span><i></i>Főszezon (jún.–aug.)</span><span>Nyitva: máj. 1. – szept. 30.</span></div>';
     cal.innerHTML=h;
   }
   function openCal(){ renderCal(); cal.hidden=false; dtBtn.setAttribute('aria-expanded','true'); var b=$('.cal-g button[aria-pressed=true]',cal)||$('.cal-g button:not([disabled])',cal); b&&b.focus({preventScroll:true}); }
@@ -242,7 +245,7 @@
   dtBtn.addEventListener('click',function(){ cal.hidden?openCal():closeCal(); });
   cal.addEventListener('click',function(e){
     var b=e.target.closest('button'); if(!b) return;
-    if(b.hasAttribute('data-m')){ calM=new Date(calM.getFullYear(),calM.getMonth()+(+b.getAttribute('data-m')),1); renderCal(); $('.cal-h button[data-m="'+b.getAttribute('data-m')+'"]',cal).focus(); return; }
+    if(b.hasAttribute('data-m')){ var ir=+b.getAttribute('data-m'), uj=nyitoHo(calM.getFullYear(),calM.getMonth()+ir,ir); calM=uj<calMin?calMin:uj; renderCal(); var fb=$('.cal-h button[data-m="'+ir+'"]',cal); if(fb.disabled) fb=$('.cal-h button[data-m="'+(-ir)+'"]',cal); fb.focus(); return; }
     var d=new Date(calM.getFullYear(),calM.getMonth(),+b.getAttribute('data-d'));
     sel=d; dtVal.textContent=d.getFullYear()+'. '+HU_M[d.getMonth()]+' '+d.getDate()+'., '+HU_D[d.getDay()];
     dtSeason.textContent=season(d); dtIn.value=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
