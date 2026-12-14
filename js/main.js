@@ -101,6 +101,7 @@
     b.addEventListener('click',function(){ glCat=t[0]; glAll=false; tabEls.forEach(function(x,j){ x.setAttribute('aria-selected',j===i?'true':'false'); }); layoutGallery(true); });
     glTabs.appendChild(b); tabEls.push(b);
   });
+  var glKeskeny=W.matchMedia('(max-width:900px)');
   function glList(){ return $$('.gi',glGrid).filter(function(b){ return glCat==='mind'||b.getAttribute('data-c')===glCat; }); }
   function layoutGallery(changed){
     var all=$$('.gi',glGrid), list=glList(), k=0;
@@ -112,6 +113,11 @@
       k++;
       if(changed){ b.classList.add('in'); }
     });
+    if(glKeskeny.matches){ /* két hasáb: ha a sor végén egy kép magára maradna, széles lesz */
+      var latszo=list.filter(function(b){ return !b.classList.contains('hide'); }), db=0;
+      latszo.forEach(function(b){ if(b.classList.contains('big')||b.classList.contains('wide')) db=0; else db++; });
+      if(db%2===1) latszo[latszo.length-1].classList.add('wide');
+    }
     var more=list.length>SHOW;
     glMore.parentNode.style.display=more?'':'none';
     $('.pill-l',glMore).textContent=glAll?'Kevesebb fotó':'Összes fotó ('+list.length+')';
@@ -119,6 +125,7 @@
   }
   glMore.addEventListener('click',function(){ glAll=!glAll; layoutGallery(true); if(!glAll){ var y=docTop($('#galeria'))-20; W.scrollTo({top:y,behavior:reduce?'auto':'smooth'}); } });
   layoutGallery(false);
+  if(glKeskeny.addEventListener) glKeskeny.addEventListener('change',function(){ layoutGallery(false); }); else if(glKeskeny.addListener) glKeskeny.addListener(function(){ layoutGallery(false); });
 
   /* ======================= BETŰNKÉNTI / TÜKÖR ÉS PILL MÉRÉS ======================= */
   /* (a tükröződés tisztán CSS, a data-t attribútumból) */
@@ -166,13 +173,57 @@
 
   /* ======================= TÉRKÉP: csak kattintásra kér a Google-tól ======================= */
   var map=$('#map'), mapBtn=$('#mapBtn');
-  if(map && mapBtn) mapBtn.addEventListener('click',function(){
+  function terkepBe(fokusz){
+    if(!map || map.classList.contains('is-on')) return;
     var f=D.createElement('iframe');
     f.src='https://maps.google.com/maps?q='+encodeURIComponent('Adamkó Apartmanház, 7677 Orfű, Dollár utca 34.')+'&z=15&hl=hu&output=embed';
     f.title='Térkép: Adamkó Apartmanház, 7677 Orfű, Dollár utca 34.'; f.loading='lazy'; f.setAttribute('allowfullscreen','');
     f.setAttribute('referrerpolicy','no-referrer-when-downgrade');
-    map.appendChild(f); map.classList.add('is-on'); f.focus&&f.focus({preventScroll:true});
-  });
+    map.appendChild(f); map.classList.add('is-on'); if(fokusz && f.focus) f.focus({preventScroll:true});
+  }
+  if(map && mapBtn) mapBtn.addEventListener('click',function(){ terkepBe(true); });
+
+  /* ======================= SÜTI-ABLAK ======================= */
+  /* Követő süti nincs; az egyetlen választható tétel a Google Térkép. Engedéllyel a Kapcsolat részhez érve magától betöltődik.
+     A döntés a böngészőben marad (localStorage 'adamko_suti'); a lábléc és a menü „Sütik” gombja újranyitja. */
+  var SK_KULCS='adamko_suti', sk=$('#sk'), skSet=$('#skSet'), skBeall=$('#skBeall'), skMap=$('#skMap'), skMin=$('#skMin'), skOk=$('#skOk');
+  function skOlvas(){ try{ var v=JSON.parse(localStorage.getItem(SK_KULCS)||'null'); return v&&v.v===1?v:null; }catch(e){ return null; } }
+  function skIr(terkep){ try{ localStorage.setItem(SK_KULCS,JSON.stringify({v:1,terkep:!!terkep,ido:new Date().toISOString()})); }catch(e){} }
+  var skValasz=skOlvas(), skT=0;
+  function skTerkepFigyel(){
+    if(!map || !skValasz || !skValasz.terkep || map.classList.contains('is-on')) return;
+    if('IntersectionObserver' in W){ var mio=new IntersectionObserver(function(es){ if(es[0].isIntersecting){ mio.disconnect(); if(skValasz&&skValasz.terkep) terkepBe(false); } },{rootMargin:'300px 0px'}); mio.observe(map); }
+    else terkepBe(false);
+  }
+  function skBeallMod(on){
+    skSet.hidden=!on; skBeall.setAttribute('aria-expanded',on?'true':'false');
+    $('.sk-bl',skMin).textContent=on?'Választás mentése':'Csak a szükségesek';
+  }
+  function skNyit(beall){
+    if(!sk) return;
+    clearTimeout(skT); skMap.checked=!!(skValasz&&skValasz.terkep); skBeallMod(!!beall);
+    if(sk.hidden){ sk.hidden=false; void sk.offsetWidth; }
+    sk.classList.add('on');
+    if(beall) setTimeout(function(){ skMap.focus({preventScroll:true}); },400);
+  }
+  function skZar(terkep){
+    skValasz={v:1,terkep:!!terkep}; skIr(terkep);
+    sk.classList.remove('on'); skT=setTimeout(function(){ sk.hidden=true; },700);
+    skTerkepFigyel();
+  }
+  if(sk){
+    skBeall.addEventListener('click',function(){ skBeallMod(skSet.hidden); });
+    skMin.addEventListener('click',function(){ skZar(!skSet.hidden && skMap.checked); });
+    skOk.addEventListener('click',function(){ skZar(true); });
+    $$('.js-suti').forEach(function(b){ b.addEventListener('click',function(e){ e.preventDefault(); if(H.classList.contains('menu-open')) setMenu(false); skNyit(true); }); });
+    if(skValasz) skTerkepFigyel();
+    else { /* a betöltő és a hős belépése után, az első görgetésre vagy pár másodperc múlva – ne a belépő animációt takarja */
+      var skMutat=function(){ if(skMutat.k) return; skMutat.k=1; W.removeEventListener('scroll',skGorget); skNyit(false); };
+      var skGorget=function(){ if(H.classList.contains('settled') && scrollY>60) skMutat(); };
+      W.addEventListener('scroll',skGorget,{passive:true});
+      (function var_(){ if(H.classList.contains('settled')) setTimeout(skMutat,3200); else setTimeout(var_,300); })();
+    }
+  }
 
   /* ======================= LIGHTBOX ======================= */
   var lb=$('#lb'), lbImg=$('#lbImg'), lbN=$('#lbN'), lbC=$('#lbC'), lbList=[], lbI=0, lbRet=null;
@@ -297,6 +348,37 @@
   var lns=$$('.ln',heroT);
   var heroSajat=!!(T && T.heroCsere);
   if(heroSajat) hero.classList.add('is-sajat');
+  /* telefon és tablet (≤900 px): ugyanaz a gondolat álló képernyőn – a két sor az égen, a tetővonaltól
+     jobbra lépcsőzve, a lehető legnagyobb méretben; a képernyő szélén a lap margója a határ */
+  function heroFitMob(Wd,Hh,st,band){
+    st.setProperty('--tf','100px');
+    var w=lns.map(function(l){ return l.firstChild.offsetWidth/100; }), pad=Math.min(80,Math.max(20,Wd*.042)), hdB=hd.offsetHeight;
+    if(heroSajat){ /* cserélt főkép: bal felső sáv, egymás alatt */
+      var Fs=Math.max(34,Math.min((Wd-2*pad)/Math.max.apply(null,w),Hh*.1)), gy=hdB+Math.max(24,Hh*.045);
+      st.setProperty('--tf',Fs+'px'); st.setProperty('--x0',pad+'px'); st.setProperty('--x1',pad+'px');
+      st.setProperty('--y0',gy+'px'); st.setProperty('--y1',(gy+Fs)+'px'); M.hero={F:Fs,x:[pad,pad],y:gy};
+      return;
+    }
+    var gap=Math.max(14,Wd*.035), best={F:0}, Fmax=Math.min(Wd*.2,130);
+    for(var y0=hdB+Math.max(18,Hh*.028); y0<=Hh*.4; y0+=4){
+      for(var F=Fmax; F>=best.F && F>=34; F-=1){
+        var ok=true, xs=[];
+        for(var i=0;i<lns.length;i++){
+          var ya=y0+i*F+.12*F, yb=y0+(i+1)*F;
+          var x=Math.max(pad,band(ya,yb,true)+gap), r=Math.min(Wd-pad,band(ya,yb,false)-gap);
+          if(x+w[i]*F>r){ ok=false; break; } xs.push(x);
+        }
+        if(!ok) continue;
+        if(F>best.F) best={F:F,y:y0,x:xs};
+        break;
+      }
+    }
+    if(!best.F){ var Fb=Math.max(34,(Wd-2*pad)/Math.max.apply(null,w)); best={F:Fb,y:hdB+24,x:[pad,pad]}; }
+    st.setProperty('--tf',best.F+'px');
+    st.setProperty('--x0',best.x[0].toFixed(1)+'px'); st.setProperty('--y0',best.y.toFixed(1)+'px');
+    st.setProperty('--x1',best.x[1].toFixed(1)+'px'); st.setProperty('--y1',(best.y+best.F).toFixed(1)+'px');
+    M.hero=best;
+  }
   function heroFit(){
     var Wd=hero.offsetWidth, Hh=hero.offsetHeight, st=hero.style;
     if(heroSajat && Wd>=900){ /* cserélt főkép: a cím a bal felső sávban, a leghosszabb sor a szélesség ~58%-áig */
@@ -308,13 +390,13 @@
       st.setProperty('--y0',gy+'px'); st.setProperty('--y1',(gy+Fg)+'px'); M.hero={F:Fg,x:[gpad,gpad],y:gy};
       return;
     }
-    if(Wd<900){ ['--tf','--x0','--y0','--x1','--y1'].forEach(function(p){ st.removeProperty(p); }); return; }
     var boxT=-.03*Hh, s=Math.max(Wd/1536,1.06*Hh/1024), ox=(Wd-1536*s)/2;
     function band(y0,y1,left){ /* a legszigorúbb határ a [y0,y1] képernyő-sávban */
       var v=left?-1e9:1e9;
       for(var k=0;k<40;k++){ var a=boxT+k*16*s, b=a+16*s; if(b<y0||a>y1) continue; if(k>=SL.length||SL[k]<0) return left?1e9:-1e9; var x=ox+(left?SL[k]:SR[k])*s; v=left?Math.max(v,x):Math.min(v,x); }
       return v;
     }
+    if(Wd<900){ heroFitMob(Wd,Hh,st,band); return; }
     st.setProperty('--tf','100px');
     var w=lns.map(function(l){ return l.firstChild.offsetWidth/100; });
     var gap=Math.max(26,Wd*.02), gapR=Math.max(30,Wd*.024), hdB=hd.offsetHeight;
@@ -379,6 +461,24 @@
     }
   }
   setInterval(function(){ if(Math.abs(scrollY-SMY)>.5) dirty=true; },180);
+
+  /* ======================= ÉRINTŐKÉPERNYŐ ======================= */
+  /* (hover:none): a beragadó :hover ki van kapcsolva (html.tch), a mozdulat koppintásra egyszer lejátszódik */
+  var tchMq=W.matchMedia('(hover:none)');
+  function tchSet(){ H.classList.toggle('tch',tchMq.matches); }
+  tchSet(); if(tchMq.addEventListener) tchMq.addEventListener('change',tchSet);
+  function tap(e,ms){ if(!e) return; clearTimeout(e._tap); e.classList.add('is-tap'); e._tap=setTimeout(function(){ e.classList.remove('is-tap'); },ms||900); }
+  D.addEventListener('pointerdown',function(e){
+    if(e.pointerType==='mouse' || !e.target.closest) return;
+    tap(e.target.closest('.pill, .circ, .gi, .badge, .rf, .pk, .dw-x'));
+  },{passive:true});
+  if('IntersectionObserver' in W){
+    var capIo=new IntersectionObserver(function(es){ es.forEach(function(e){
+      if(!e.isIntersecting || !H.classList.contains('tch') || e.target._capDone) return;
+      e.target._capDone=1; var t=e.target; setTimeout(function(){ tap(t,1500); },500+Math.random()*500);
+    }); },{threshold:.6});
+    $$('.gi').forEach(function(g){ if($('.gi-c',g)) capIo.observe(g); });
+  }
 
   /* ======================= FELBUKKANÁSOK ======================= */
   $$('main section, footer').forEach(function(sec){ $$('.rv',sec).forEach(function(e,i){ e.style.setProperty('--rd',(Math.min(i%6,5)*.07).toFixed(2)+'s'); }); });

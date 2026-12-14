@@ -373,7 +373,8 @@ window.ADATKEZELES=[
 ]},
 {"n":7,"t":"Sütik és a térkép","i":[
 "A weboldal nem használ követő vagy hirdetési sütit, és nem méri a látogatottságot.",
-"A Kapcsolat részben lévő Google-térkép csak akkor töltődik be, ha a „Térkép betöltése” gombra kattint. Ekkor a böngészője kapcsolatba lép a Google szervereivel: a Google láthatja az IP-címét, és saját sütiket helyezhet el. Erről a Google adatvédelmi tájékoztatója (policies.google.com/privacy) ad részletes információt.",
+"A Kapcsolat részben lévő Google-térkép csak akkor töltődik be, ha a „Térkép betöltése” gombra kattint, vagy ha a süti-ablakban engedélyezte a Google Térképet. Ekkor a böngészője kapcsolatba lép a Google szervereivel: a Google láthatja az IP-címét, és saját sütiket helyezhet el. Erről a Google adatvédelmi tájékoztatója (policies.google.com/privacy) ad részletes információt.",
+"A süti-ablakban hozott döntését (engedélyezte-e a Google Térképet és mikor) a böngészője helyi tárhelyén (localStorage) őrizzük, a szerverre nem kerül. A lábléc „Süti-beállítások” gombjával bármikor módosíthatja.",
 "A tartalomkezelő (admin) felület belépéskor egy, a működéséhez szükséges munkamenet-sütit használ; ez a látogatókat nem érinti."
 ]}
 ];

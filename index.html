@@ -52,7 +52,7 @@
     <a href="#ajanlatkeres"><span class="mn">09</span>Ajánlatkérés</a>
     <a href="#kapcsolat"><span class="mn">10</span>Kapcsolat</a>
   </nav>
-  <div class="menu-foot"><span>7677 Orfű, Dollár utca 34.</span><a href="tel:+36304539216">+36 30 453 9216</a><button type="button" class="menu-aszf js-aszf">ÁSZF</button><button type="button" class="menu-aszf js-adat">Adatkezelés</button></div>
+  <div class="menu-foot"><span>7677 Orfű, Dollár utca 34.</span><a href="tel:+36304539216">+36 30 453 9216</a><button type="button" class="menu-aszf js-aszf">ÁSZF</button><button type="button" class="menu-aszf js-adat">Adatkezelés</button><button type="button" class="menu-aszf js-suti">Sütik</button></div>
 </div>
 
 <main id="top">
@@ -340,7 +340,7 @@
       <div><h3>Ház</h3><a href="#rolunk" class="rf" data-t="Rólunk">Rólunk</a><a href="#apartmanok" class="rf" data-t="Apartmanjaink">Apartmanjaink</a><a href="#szolgaltatasok" class="rf" data-t="Szolgáltatásaink">Szolgáltatásaink</a><a href="#galeria" class="rf" data-t="Galéria">Galéria</a></div>
       <div><h3>Foglalás</h3><a href="#arak" class="rf" data-t="Árak">Árak</a><a href="#kedvezmenyek" class="rf" data-t="Kedvezmények">Kedvezmények</a><a href="#programok" class="rf" data-t="Programok">Programok</a><button type="button" class="rf js-aszf" data-t="ÁSZF">ÁSZF</button><button type="button" class="rf js-adat" data-t="Adatkezelés">Adatkezelés</button></div>
     </div>
-    <div class="ft-bar"><span>© 2026 Adamkó Kft.</span><span>Érkezés 14 órától · távozás 10 óráig</span><a href="#top" class="rf" data-t="Vissza az elejére ↑">Vissza az elejére ↑</a></div>
+    <div class="ft-bar"><span>© 2026 Adamkó Kft. <i class="ft-sep" aria-hidden="true">·</i> <button type="button" class="rf js-suti" data-t="Süti-beállítások">Süti-beállítások</button></span><span>Érkezés 14 órától · távozás 10 óráig</span><a href="#top" class="rf" data-t="Vissza az elejére ↑">Vissza az elejére ↑</a></div>
   </div>
 </footer>
 
@@ -361,6 +361,23 @@
   <button type="button" class="circ circ--lb lb-prev" id="lbPrev" aria-label="Előző fotó"><span class="cw" aria-hidden="true"><i></i></span><i class="ar ar-l a1"></i><i class="ar ar-l a2"></i></button>
   <button type="button" class="circ circ--lb lb-next" id="lbNext" aria-label="Következő fotó"><span class="cw" aria-hidden="true"><i></i></span><i class="ar ar-r a1"></i><i class="ar ar-r a2"></i></button>
   <button type="button" class="dw-x lb-x" id="lbX" aria-label="Bezárás"><i></i><i></i></button>
+</div>
+
+<!-- SÜTI-ABLAK: a választás a böngészőben marad; a Google Térkép csak engedéllyel töltődik be magától -->
+<div class="sk" id="sk" role="dialog" aria-labelledby="skT" aria-describedby="skP" hidden>
+  <span class="sk-hz" aria-hidden="true"></span>
+  <span class="yr sk-k">/Sütik</span>
+  <h2 class="sk-t" id="skT">Csak ami kell.</h2>
+  <p class="sk-p" id="skP">Az oldal nem használ követő vagy hirdetési sütit. Egyetlen külső tartalma a Google Térkép: ha engedélyezi, a Kapcsolat részben magától betöltődik, és a Google ekkor saját sütiket helyezhet el. <button type="button" class="tlink js-adat">Adatkezelés</button></p>
+  <div class="sk-set" id="skSet" hidden>
+    <div class="sk-row"><div class="sk-rt"><b>Szükséges</b><span>Megjegyzi a választását ebben a böngészőben. Mindig aktív.</span></div><span class="sk-sw is-fix" aria-hidden="true"><i></i></span></div>
+    <label class="sk-row"><span class="sk-rt"><b>Google Térkép</b><span>Külső tartalom a Kapcsolat részben.</span></span><input type="checkbox" class="sk-in" id="skMap"><span class="sk-sw" aria-hidden="true"><i></i></span></label>
+  </div>
+  <div class="sk-btns">
+    <button type="button" class="sk-l" id="skBeall" aria-expanded="false" aria-controls="skSet">Beállítások</button>
+    <button type="button" class="sk-b sk-b--line" id="skMin"><span class="pill-w" aria-hidden="true"><i></i></span><span class="sk-bl">Csak a szükségesek</span></button>
+    <button type="button" class="sk-b" id="skOk"><span class="pill-w" aria-hidden="true"><i></i></span><span class="sk-bl">Elfogadom</span></button>
+  </div>
 </div>
 
 <script src="js/adatok.js"></script>
