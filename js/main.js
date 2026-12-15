@@ -30,26 +30,32 @@
     var gcl=$$('[data-szoveg="galeria-cim"] .st-l');
     T.galeriaCim.forEach(function(t,i){ if(gcl[i] && gcl[i].textContent!==t) gcl[i].textContent=t; });
   }
+  if(T && T.arakEv){
+    var acl=$$('[data-szoveg="arak-cim"] .st-l');
+    if(acl[1] && acl[1].textContent!==T.arakEv+'.') acl[1].textContent=T.arakEv+'.';
+  }
+  /* az árak és a minimumok az adminból jönnek, ha ott már közzétették őket; különben az adatok.js-ből */
+  var ARAK=(T&&T.arak)||A.arak||[], MINIMUM=(T&&T.minimum)||A.minimum||[];
 
   /* ======================= TARTALOM AZ ADATOKBÓL ======================= */
   /* apartmantípusok: létszám, leírás és a minimálisan fizetendő összeg */
   var capRow=$('#capRow');
   (A.tipusok||[]).forEach(function(t,i){
-    var m=(A.minimum||[])[i];
-    capRow.appendChild(el('div','cp rv','<b>'+t[0]+'<small>fő</small></b><p>'+t[1]+'</p>'+(m?'<span>Minimum: '+m[1]+' díja '+m[2]+'</span>':'')));
+    var m=MINIMUM[i];
+    capRow.appendChild(el('div','cp rv','<b>'+t[0]+'<small>fő</small></b><p>'+t[1]+'</p>'+(m?'<span>Minimum: '+esc(m[1])+' díja'+(m[2]?' '+esc(m[2]):'')+'</span>':'')));
   });
   /* díjmentes szolgáltatások */
   var svList=$('#svList'); (A.ingyenes||[]).forEach(function(s){ svList.appendChild(el('li','',s)); });
   /* ártáblázat */
   var prT=$('#prTable');
   prT.appendChild(el('div','pt-head','<span>Időszak</span><span>16 év felett</span><span>1–16 év között</span>'));
-  (A.arak||[]).forEach(function(g){
-    prT.appendChild(el('div','pt-g','<b>'+g.cim+'</b><span>'+g.al+'</span>'));
+  ARAK.forEach(function(g){
+    prT.appendChild(el('div','pt-g','<b>'+esc(g.cim)+'</b>'+(g.al?'<span>'+esc(g.al)+'</span>':'')));
     g.sorok.forEach(function(r){
-      prT.appendChild(el('div','pt-row','<span>'+r[0]+'</span><span class="pt-n">'+ft(r[1])+'<small>Ft + IFA</small></span><span class="pt-n">'+ft(r[2])+'<small>Ft</small></span>'));
+      prT.appendChild(el('div','pt-row','<span>'+esc(r[0])+'</span><span class="pt-n">'+ft(r[1])+'<small>Ft + IFA</small></span><span class="pt-n">'+ft(r[2])+'<small>Ft</small></span>'));
     });
   });
-  var prMin=$('#prMin'); (A.minimum||[]).forEach(function(m){ prMin.appendChild(el('div','pm rv','<span>'+m[0]+'</span><b>'+m[1]+'</b><p>'+m[2]+'</p>')); });
+  var prMin=$('#prMin'); MINIMUM.forEach(function(m){ prMin.appendChild(el('div','pm rv','<span>'+esc(m[0])+'</span><b>'+esc(m[1])+'</b>'+(m[2]?'<p>'+esc(m[2])+'</p>':''))); });
   var info=$('#info'); (A.tudnivalok||[]).forEach(function(t){ info.appendChild(el('li','rv','<b>'+t[0]+'</b><p>'+t[1]+'</p>')); });
 
   /* harmonika (programok és ÁSZF) */
